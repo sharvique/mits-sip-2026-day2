@@ -1,1 +1,3 @@
-Sharvi Namdeo
+Name: Sharvi Namdeo
+Enrollment Number: BTAI25O1124
+Learning Summary: Today I learned how to manage branches, commits, and pull requests using Git and GitHub, along with foundational data manipulation using NumPy arrays (indexing, slicing, and mathematical operations) and Pandas Series and DataFrames (selecting, filtering, and handling missing values).
