@@ -1,0 +1,3 @@
+Name : Khushi Pal
+Enrollment : BTCB25O1069
+Today I learned How to collabrate on a shared github repository by cloning , committing , and pushing changes.
